@@ -1,52 +1,46 @@
-#include <iostream>
+#include<iostream>
+#include<string>
 using namespace std;
 
-int main()
-{
-    int i = 1;
-
-    do
-    {
-        cout << i << endl;
-        i++;
-    }
-    while (i <= 10);
-
-    return 0;
-}
 
 
+//this is class first i introduce class b/c this is blue print in there we only give a variable to function
+class Myprofile{
+    public:
+    //  1.in here a variables that stores data  (Attributes)
+    string name ;
+    string fathername ;
+    int marks ;
+    int age ;
+    int mynetworth ;
 
-
-
-
-#include <iostream>
-using namespace std;
-
-int main()
-{
-    int money;
-
-    cout << "Enter money that are your net worth: ";
-    cin >> money;
-
-    switch(money)
-    {
-        case 5:
-            cout << "8crore";
-            break;
-
-        case 2:
-            cout << "9billion";
-            break;
-
-        case 9:
-            cout << "67thousand trillion";
-            break;
-
-        default:
-            cout << "i am cyrex my net worth is 34 trillion thousand dollars";
+    //supose i named here void cyrex
+    // function that works (Methods)
+    void cyrex (){
+        cout<< "my name is"<< name<<endl;
+    
     }
 
-    return 0;
+};
+
+int main (){
+    Myprofile myinfo ;
+    // Attribute ko use karti huwe data dala
+    myinfo.name ="Ukasha";
+    myinfo.fathername = "Shafi";
+    myinfo.marks=578;
+    myinfo.mynetworth= 0;
+    myinfo.age= 16;
+
+    // method function call karki kam karwaya matlab output dia kuch hua
+
+    myinfo.cyrex ();
+
+
+
+    return 0 ;
+
+
+
+
 }
