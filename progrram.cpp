@@ -30,3 +30,9 @@ int main (){
     myinfo.cyrex ();
     return 0 ;
 }
+
+
+
+
+
+
