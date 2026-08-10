@@ -2,31 +2,39 @@
 #include <string>
 using namespace std;
 
-class Encap
+class Student
 {
 private:
-    int bankbalance;
     int rollno;
 
 public:
     int age;
     string name;
-    void showrollno(int a)
+
+    // Setter
+    void setData(int r)
     {
-        rollno = a;
-        cout << "this is my roll number" << rollno << endl;
+        rollno = r;
     }
 
+    // Getter
+    void getData()
+    {
+        cout << "Name: " << name << endl;
+        cout << "Age: " << age << endl;
+        cout << "Roll No: " << rollno << endl;
+    }
 };
 
 int main()
 {
+    Student cyrex;
 
-    Encap cyrex;
     cyrex.age = 16;
     cyrex.name = "Ukasha";
-    cyrex.showrollno(893583);
 
-    cout << "this is my age" << cyrex.age << endl
-         << "this is my name" << cyrex.name << endl;
+    cyrex.setData(893583);   // Setter
+    cyrex.getData();         // Getter
+
+    return 0;
 }
